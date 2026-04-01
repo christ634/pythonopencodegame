@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.game-container {
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #00ff88;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #00ff88;
+}
+
+.score, .high-score {
+    color: #fff;
+    font-size: 1.2rem;
+    margin: 10px 0;
+}
+
+.high-score {
+    color: #ffd700;
+}
+
+#gameCanvas {
+    background: #0a0a0a;
+    border: 4px solid #00ff88;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+    margin: 20px 0;
+}
+
+.controls {
+    margin: 20px 0;
+}
+
+button {
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    background: #00ff88;
+    color: #1a1a2e;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: all 0.3s ease;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #00cc6a;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 136, 0.5);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.instructions {
+    color: #888;
+    margin-top: 15px;
+}
+
+.instructions p {
+    margin: 5px 0;
+}
+
+.game-over {
+    color: #ff4757;
+    font-size: 2rem;
+    margin: 20px 0;
+    text-shadow: 0 0 10px #ff4757;
+    display: none;
+}
